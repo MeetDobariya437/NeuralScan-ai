@@ -1,0 +1,25 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
+  theme: {
+    extend: {
+      colors: {
+        background: "#111317",
+        primary: "#00ffff",
+        secondary: "#8a2be2",
+        glass: "rgba(255, 255, 255, 0.03)",
+        glassStroke: "rgba(255, 255, 255, 0.1)",
+      },
+      backgroundImage: {
+        'neural-gradient': 'linear-gradient(135deg, rgba(0, 255, 255, 0.1) 0%, rgba(138, 43, 226, 0.1) 100%)',
+      },
+      animation: {
+        'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+      }
+    },
+  },
+  plugins: [],
+}
